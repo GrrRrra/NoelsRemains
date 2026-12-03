@@ -5,6 +5,27 @@
 
 ---
 
+#### 2026-12-01 게임 제작·법률·Steam 출시/유지보수 상시 규약(`GAME_DEV_RULES.md`) 도입 및 `AGENTS.md` 연동
+
+- **요청 / 출처**: 현재 대화 사용자 요청 (법률·규제, Steam 출시 및 출시 후 업데이트·유지보수, 게임 디자인 핵심 법칙, UI/UX·접근성 규약, 개발·아키텍처·프로덕션 규약을 단일 MD 문서로 정리하고 `NoelsRemains` 제작 rules에 상시 반영되도록 구성). 기준 커밋 `c560fca` (`레거시 문서 규정`).
+- **변경 내용**:
+  - `GAME_DEV_RULES.md` 신규 생성:
+    - 1절: 법률·규제(GRAC 등급분류, 폰트/에셋/오픈소스/엔진 라이선스, 상표권 및 적십자 표장 금지, 개인정보처리방침/ToS, 확률형 아이템 규제).
+    - 2절: Steam 출시 규약(AI Disclosure, 상점 정직성, PC 디스플레이/Alt+Tab/Overlay, Steam Cloud/Input/도전과제) 및 출시 후 유지보수 규약(SemVer, `saveVersion` 세이브 하위 호환·Atomic Write, `beta`→`default` 브랜치 배포, 로그/핫픽스, 현지화 구조).
+    - 3절: 게임 디자인 핵심 법칙(코어 루프, 3C, 게임 필/주스, 플로우·기승전결, 어포던스/시그니파이어, 리스크·리턴, Show Don't Tell).
+    - 4절: UI/UX 및 접근성 규약(피츠/힉의 법칙, 16:9·16:10 Steam Deck·21:9 대응, 입력 장치 전환, 색각 이상·볼륨 분리·키 리바인딩·화면 흔들림 끄기).
+    - 5절: Unity 6 개발·아키텍처·프로덕션 규약(YAGNI/버티컬 슬라이스, 데이터·로직 분리, SRP/이벤트 디커플링, 프레임 독립성, 오브젝트 풀링/GC 방지, `Assets/_Project/` 폴더·프리팹·Git LFS·네이밍).
+    - 6절: 단계별 상시 자가 점검표(기능 구현 / 에셋·UI / Steam 배포).
+  - `AGENTS.md` 수정: 2절(문서 역할과 우선순위) 및 3절(작업 시작 절차)에 `GAME_DEV_RULES.md`를 정식 등록해 모든 제작 작업에서 상시 참조·반영되도록 연결.
+  - C# 스크립트(`Assets/_Project/Scripts/`, `Assets/_Project/Editor/`), 씬(`PrototypeArena.unity`), `ProjectSettings/`, `HANDOFF.md`는 변경 없음.
+- **검증 결과**:
+  - `git status --short --branch`, `git log -n 1 --oneline` (`c560fca`) 및 기존 `AGENTS.md`, `CHECKPOINT.md`, `CHECKLIST.md` 직접 열람 대조 완료.
+  - C# 컴파일 / Unity 에디터 실행: `미실행 — 문서(MD) 추가 및 규칙 연동 작업으로 코드·씬 변경 없음`.
+- **미확인 / 보류 이슈 (`USER-PENDING`)**:
+  - `GAME_DEV_RULES.md`의 세부 기준(특히 Steam 출시 타겟 기능 범위: Steam Deck/컨트롤러 지원, 현지화 언어 범위, 유료 DLC/수익화 여부, 한국 GRAC 심의 진행 시점)이 사용자 계획과 일치하는지 확인 필요.
+
+---
+
 #### 2026-12-01 레거시 문서 체계(`AGENTS.md`, `CHECKPOINT.md`, `CHECKLIST.md`) 도입
 
 - **요청 / 출처**: 현재 대화 사용자 요청 (`METIS_ANAN`의 체크포인트·체크리스트·에이전트 메모리 운영 방식을 참고해 `NoelsRemains`에 사실 기반 레거시 히스토리 문서 체계 도입, 허위 기록 금지 및 이슈 임의 처리 금지 원칙 명시). 기준 커밋 `0d95296` (`docs: add development handoff document`).

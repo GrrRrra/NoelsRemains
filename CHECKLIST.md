@@ -5,6 +5,16 @@
 
 ---
 
+## 2026-12-01 게임 제작·Steam 출시/유지보수 규약 (`GAME_DEV_RULES.md`) 도입
+
+- [x] 루트에 `GAME_DEV_RULES.md` 신규 생성 완료 (법률·저작권, Steam 출시 및 유지보수, 게임 디자인 법칙, UI/UX·접근성, Unity 6 개발·아키텍처 규약, 단계별 점검표 포함).
+- [x] `AGENTS.md` 2절(문서 역할·우선순위)과 3절(작업 시작 절차)에 `GAME_DEV_RULES.md` 상시 참조 규칙 연동 완료.
+- [x] 기존 C# 스크립트·씬·`ProjectSettings/`·`HANDOFF.md` 변경 없음 확인.
+- [ ] (USER-PENDING) `GAME_DEV_RULES.md`의 법률·Steam 출시·디자인·UI/UX·개발 규약 내용 검토 및 프로젝트 방향과 다른 항목 보완 여부 확인.
+- [ ] (USER-PENDING) 출시 세부 정책 확정(지원 언어, 컨트롤러/Steam Deck 필수 지원 여부, 한국 GRAC 심의 시점, AI 생성 에셋 사용 여부).
+
+---
+
 ## 2026-12-01 레거시 문서 체계 도입 (`AGENTS.md`, `CHECKPOINT.md`, `CHECKLIST.md`)
 
 - [x] 루트에 `AGENTS.md`, `CHECKPOINT.md`, `CHECKLIST.md` 생성 완료 (기존 `HANDOFF.md` 원문 보존).
